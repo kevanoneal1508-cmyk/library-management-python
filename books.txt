@@ -1,0 +1,6 @@
+Novel|Laskar Pelangi|Andrea Hirata|2005|Available
+Education|Python Basic|John Doe|2023|Borrowed
+Novel|1984|George Orwell|1949|Available
+Education|The C Programming Language|Brian Kernighan|1988|Available
+Novel|Laskar Pelangi - Andrea Hirata - 2005 - Available|Andrea Hirat|2005|Available
+Novel|Laskar Pelangi|Andrea Hirata|2005|Available
